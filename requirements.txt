@@ -1,0 +1,23 @@
+# --- Core Web Framework ---
+streamlit
+
+# --- NLP Processing ---
+spacy
+transformers
+torch
+sentencepiece
+
+# --- Rule-based Reasoning ---
+experta
+
+# --- Explainability ---
+lime
+
+# --- Machine Learning / Scoring ---
+scikit-learn
+numpy
+pandas
+
+# --- Utility Libraries ---
+jsonschema
+reportlab

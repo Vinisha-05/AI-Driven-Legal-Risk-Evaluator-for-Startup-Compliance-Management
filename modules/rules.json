@@ -1,0 +1,38 @@
+{
+    "data privacy": {
+        "law": "GDPR / IT Act 2000",
+        "recommendation": "Implement clear data protection policies and ensure explicit user consent for data collection."
+    },
+    "licensing": {
+        "law": "Intellectual Property Rights",
+        "recommendation": "Verify software and product licenses. Register any proprietary technology or brand name."
+    },
+    "financial compliance": {
+        "law": "Companies Act / FCPA",
+        "recommendation": "Maintain transparent financial reporting and implement anti-fraud internal checks."
+    },
+    "employment": {
+        "law": "Labor Laws & Contract Act",
+        "recommendation": "Create compliant employment agreements and follow minimum wage & work-hour standards."
+    },
+    "ai ethics": {
+        "law": "AI Act / Ethical AI Guidelines",
+        "recommendation": "Ensure model transparency and bias testing before deployment to end-users."
+    },
+    "cybersecurity": {
+        "law": "IT Act 2000 / Cybersecurity Guidelines",
+        "recommendation": "Encrypt all sensitive information and regularly audit your infrastructure for vulnerabilities."
+    },
+    "consumer protection": {
+        "law": "Consumer Protection Act",
+        "recommendation": "Disclose pricing, refund, and warranty terms clearly to users."
+    },
+    "healthcare compliance": {
+        "law": "HIPAA / Medical Data Protection Laws",
+        "recommendation": "Ensure patient data confidentiality, implement secure data storage, and comply with medical privacy regulations."
+    },
+    "healthcare": {
+        "law": "HIPAA / Medical Data Protection Laws",
+        "recommendation": "Ensure patient data confidentiality, implement secure data storage, and comply with medical privacy regulations."
+    }
+}
